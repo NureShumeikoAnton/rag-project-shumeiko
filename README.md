@@ -15,7 +15,7 @@
 
    ```powershell
    python -m venv .venv
-   .venv\Scripts\python.exe -m pip install sentence-transformers chromadb ollama
+   .venv\Scripts\python.exe -m pip install sentence-transformers chromadb ollama beautifulsoup4
    ```
 
 3. Встановити [Ollama](https://ollama.com/download) та завантажити модель генерації:
