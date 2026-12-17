@@ -41,3 +41,13 @@
 .venv\Scripts\python.exe src\retrieval\hybrid.py "When does the referee call a jump ball in basketball?"
 .venv\Scripts\python.exe src\evaluation\retrievers.py
 ```
+
+Тестування системи: агреговані метрики на золотому наборі tests/gold-set.jsonl, поведінкові та метаморфні тести:
+
+```powershell
+.venv\Scripts\python.exe src\evaluation\evaluate.py
+.venv\Scripts\python.exe src\evaluation\behavior.py
+.venv\Scripts\python.exe src\evaluation\metamorphic.py
+```
+
+Запити з ознаками ін'єкції промпта відхиляються фільтром src/generation/guard.py; параметр `--no-guard` скрипту rag.py вимикає фільтр.

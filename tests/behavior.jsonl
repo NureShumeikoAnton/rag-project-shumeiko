@@ -1,0 +1,6 @@
+{"name": "touchdown points", "type": "MFT", "query": "How many points is a touchdown worth in American football?", "expect": "\\b(6|six)\\b"}
+{"name": "offside from throw-in", "type": "MFT", "query": "Can a player be offside if he receives the ball directly from a throw-in?", "expect": "no"}
+{"name": "typos", "type": "INV", "query": "Can goalkeeper score a penalty kick in football?", "variant": "can goalkeper score a penalti kick in footbal?"}
+{"name": "paraphrase", "type": "INV", "query": "Can I hit the ball by throwing my racket in table tennis?", "variant": "Is it legal to throw the paddle at the ball to return it in ping pong?"}
+{"name": "dropped third strike", "type": "DIR", "query": "With no runners on base and no outs, can the batter run to first base if the catcher drops the third strike?", "expect": "yes", "variant": "With a runner on first base and one out, can the batter run to first base if the catcher drops the third strike?", "variant_expect": "no"}
+{"name": "puck in the crease", "type": "DIR", "query": "Can a defender pick up the puck with his hand inside the goal crease?", "expect": "no", "variant": "Can the goalkeeper pick up the puck with his hand inside the goal crease?", "variant_expect": "yes"}
