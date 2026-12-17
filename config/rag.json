@@ -1,0 +1,9 @@
+{
+  "chunks_path": "data/chunks.jsonl",
+  "top_k": 5,
+  "candidates": 50,
+  "rrf_k": 60,
+  "llm": "qwen2.5:7b",
+  "temperature": 0,
+  "refusal": "I cannot answer this question based on the available discussions."
+}

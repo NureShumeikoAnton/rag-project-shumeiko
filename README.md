@@ -15,7 +15,7 @@
 
    ```powershell
    python -m venv .venv
-   .venv\Scripts\python.exe -m pip install sentence-transformers chromadb ollama beautifulsoup4
+   .venv\Scripts\python.exe -m pip install sentence-transformers chromadb ollama beautifulsoup4 rank-bm25
    ```
 
 3. Встановити [Ollama](https://ollama.com/download) та завантажити модель генерації:
@@ -25,3 +25,19 @@
    ```
 
 Модель ембедингів завантажується бібліотекою sentence-transformers автоматично під час першого запуску.
+
+## Запуск
+
+Відповідь на запитання з цитуванням джерел (гібридний пошук і Qwen 2.5 7B через Ollama):
+
+```powershell
+.venv\Scripts\python.exe src\rag.py "Can a goalkeeper pick up the ball after a teammate heads it back to him?"
+.venv\Scripts\python.exe src\rag.py "..." --retriever dense --json answer.json
+```
+
+Порівняння щільного пошуку, BM25 і гібридного пошуку на одному запиті та на оцінювальному наборі:
+
+```powershell
+.venv\Scripts\python.exe src\retrieval\hybrid.py "When does the referee call a jump ball in basketball?"
+.venv\Scripts\python.exe src\evaluation\retrievers.py
+```
